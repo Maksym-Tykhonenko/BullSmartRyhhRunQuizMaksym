@@ -1,0 +1,22 @@
+export default [
+    "I am not afraid of walls - I am preparing to pass them. Get ready too.",
+    "One right choice today is stronger than a hundred random ones tomorrow.",
+    "Take your time - think better. Speed ​​will come with experience.",
+    "A mistake is not the end. It is a signal to become stronger.",
+    "A little knowledge every day gives great strength over time.",
+    "If the path is difficult - it means you are growing.",
+    "Mathematics trains the mind just as running trains the legs.",
+    "History teaches you not to repeat other people's mistakes.",
+    "English opens doors that you don't know about yet.",
+    "It is better to go slowly than to stop forever.",
+    "Every star is proof that you can do more.",
+    "I move forward because I know: knowledge is power.",
+    "Don't guess - understand.",
+    "Learning is a marathon, not a sprint.",
+    "The more you know, the easier it is to choose the right path.",
+    "Don't be afraid of difficult questions - they make you stronger.",
+    "Today's level is the foundation of tomorrow's victory.",
+    "I don't break against walls, I go through them with intelligence.",
+    "Even one right step changes the whole race.",
+    "If you are here - it means you are ready to grow."
+]
